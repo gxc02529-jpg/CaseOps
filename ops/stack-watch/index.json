@@ -2,8 +2,8 @@
  "repo": "CaseOps",
  "manifest": "pyproject.toml（含 2 组 extras）",
  "manifest_path": "pyproject.toml",
- "date": "2026-11-28",
- "generated_at": "2026-11-28T08:59:06Z",
+ "date": "2026-11-29",
+ "generated_at": "2026-11-29T08:54:59Z",
  "packages_total": 12,
  "audit_ok": true,
  "findings": [],
@@ -624,6 +624,15 @@
   },
   {
    "date": "2026-11-28",
+   "packages": 12,
+   "affected": 0,
+   "high": 0,
+   "drift": 0,
+   "finding_ids": [],
+   "audit_ok": true
+  },
+  {
+   "date": "2026-11-29",
    "packages": 12,
    "affected": 0,
    "high": 0,
